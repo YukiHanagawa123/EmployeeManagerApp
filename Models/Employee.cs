@@ -9,10 +9,10 @@ namespace EmployeeManagerApp.Models
 
         [Required]
         [Display(Name = "Full Name")]
-        public string FullName { get; set; }
+        public string FullName { get; set; } = string.Empty;
 
         [Required]
-        public string Department { get; set; }
+        public string Department { get; set; } = string.Empty;
 
         [Range(1, 1000000)]
         public decimal Salary { get; set; }
